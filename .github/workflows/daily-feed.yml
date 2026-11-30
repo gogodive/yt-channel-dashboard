@@ -2,8 +2,8 @@ name: daily-feed
 
 on:
   schedule:
-    # 정각(매시 0분)은 GitHub Actions 가 가장 붐벼 예약이 2~3시간 밀렸다.
-    # 정각을 피하고 일찍 당겨, 지연이 남아도 07시 전후엔 갱신되게 한다.
+    # 정각(매시 0분)은 GitHub Actions 가 가장 붐벼 피했다. 그래도 예약 실행은
+    # 수 시간씩 밀려(2026-11 기준 보통 오전, 늦으면 오후 초) 정시 갱신은 보장되지 않는다.
     - cron: "17 20 * * *"   # 20:17 UTC = 05:17 KST
   workflow_dispatch:
 
@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -53,5 +53,16 @@ jobs:
         with:
           path: site
 
+      # 배포 단계는 GitHub 쪽 일시 오류(Fetching artifact metadata failed 등)로
+      # 가끔 실패한다. 2분 쉬고 한 번 더 시도하고, 그래도 실패하면 job 을 실패로 둔다.
       - id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retrying deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 120
+
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4

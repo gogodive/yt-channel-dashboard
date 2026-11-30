@@ -114,7 +114,7 @@ def test_update_survives_api_failure(monkeypatch):
 def test_marker_does_not_match_description_callout():
     """설명용 콜아웃이 상태 콜아웃으로 오인돼 덮어써지면 안 된다."""
     description = ("📺 유튜브 데일리 대시보드: https://gogodive.github.io/... "
-                   "매일 오전 7시 자동 갱신 · 채널당 최근 200개 영상 · "
+                   "매일 자동 갱신(보통 오전) · 채널당 최근 200개 영상 · "
                    "🤖 AI 썸네일 분석: 히트 영상 목록이 바뀐 날 + 매주 월요일에...")
     assert MARKER not in description
 

@@ -1,6 +1,6 @@
 # 자사 유튜브 데일리 대시보드
 
-자사 유튜브 채널(config.yaml 등록)의 영상을 매일 아침 7시(KST)에 수집해
+자사 유튜브 채널(config.yaml 등록)의 영상을 매일 1회(보통 오전, KST) 수집해
 썸네일 + 성과 지표 HTML 대시보드로 GitHub Pages 에 배포합니다.
 인스타그램 대시보드(ig-feed-dashboard)와 같은 구조입니다.
 
