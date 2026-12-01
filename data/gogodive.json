@@ -3,7 +3,7 @@
   "handle": "gogodive",
   "channel_title": "고고다이브",
   "subscribers": 12400,
-  "fetched_at": "2026-11-30T17:47:07.735797+09:00",
+  "fetched_at": "2026-12-01T18:25:07.680009+09:00",
   "videos": [
     {
       "video_id": "KfR_Vor-hkc",
@@ -15,11 +15,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 199,
+        "views": 297,
         "likes": 1,
         "comments": 0
       },
-      "metrics_updated_at": "2026-11-30T17:47:07.735797+09:00"
+      "metrics_updated_at": "2026-12-01T18:25:07.680009+09:00"
     },
     {
       "video_id": "teLD3IBGT7U",
@@ -31,11 +31,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 2970,
+        "views": 2982,
         "likes": 7,
         "comments": 0
       },
-      "metrics_updated_at": "2026-11-30T17:47:07.735797+09:00"
+      "metrics_updated_at": "2026-12-01T18:25:07.680009+09:00"
     },
     {
       "video_id": "izR0n94fNNI",
@@ -47,11 +47,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 1118,
+        "views": 1120,
         "likes": 7,
         "comments": 0
       },
-      "metrics_updated_at": "2026-11-30T17:47:07.735797+09:00"
+      "metrics_updated_at": "2026-12-01T18:25:07.680009+09:00"
     },
     {
       "video_id": "w4NSaZRNPdY",
