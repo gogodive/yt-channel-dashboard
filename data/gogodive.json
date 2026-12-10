@@ -3,8 +3,24 @@
   "handle": "gogodive",
   "channel_title": "고고다이브",
   "subscribers": 12400,
-  "fetched_at": "2026-12-09T13:50:49.571129+09:00",
+  "fetched_at": "2026-12-10T17:52:53.125958+09:00",
   "videos": [
+    {
+      "video_id": "EMPHpeb0dbg",
+      "title": "차마 실린더는 못먹겠더라...🤤",
+      "url": "https://www.youtube.com/watch?v=EMPHpeb0dbg",
+      "thumbnail": "https://i.ytimg.com/vi/EMPHpeb0dbg/hqdefault.jpg",
+      "published_at": "2026-12-10T04:22:52Z",
+      "duration": 31,
+      "format": "shorts",
+      "frozen": false,
+      "metrics": {
+        "views": 1154,
+        "likes": 0,
+        "comments": 0
+      },
+      "metrics_updated_at": "2026-12-10T17:52:53.125958+09:00"
+    },
     {
       "video_id": "zw3DXD8EkVQ",
       "title": "프린이의 하루 ... 🥽",
@@ -15,11 +31,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 1212,
+        "views": 1217,
         "likes": 9,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-09T13:50:49.571129+09:00"
+      "metrics_updated_at": "2026-12-10T17:52:53.125958+09:00"
     },
     {
       "video_id": "KfR_Vor-hkc",
@@ -35,7 +51,7 @@
         "likes": 1,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-09T13:50:49.571129+09:00"
+      "metrics_updated_at": "2026-12-10T17:52:53.125958+09:00"
     },
     {
       "video_id": "teLD3IBGT7U",
@@ -51,7 +67,7 @@
         "likes": 7,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-09T13:50:49.571129+09:00"
+      "metrics_updated_at": "2026-12-10T17:52:53.125958+09:00"
     },
     {
       "video_id": "izR0n94fNNI",
@@ -67,7 +83,7 @@
         "likes": 7,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-09T13:50:49.571129+09:00"
+      "metrics_updated_at": "2026-12-10T17:52:53.125958+09:00"
     },
     {
       "video_id": "w4NSaZRNPdY",
@@ -3185,22 +3201,6 @@
       "metrics": {
         "views": 3322,
         "likes": 19,
-        "comments": 0
-      },
-      "metrics_updated_at": "2026-07-14T13:07:37.190393+09:00"
-    },
-    {
-      "video_id": "uKPip6x7530",
-      "title": "진지하게 하는 중입니다 #머메이드다이빙",
-      "url": "https://www.youtube.com/watch?v=uKPip6x7530",
-      "thumbnail": "https://i.ytimg.com/vi/uKPip6x7530/hqdefault.jpg",
-      "published_at": "2024-06-01T01:00:33Z",
-      "duration": 19,
-      "format": "shorts",
-      "frozen": true,
-      "metrics": {
-        "views": 2337,
-        "likes": 25,
         "comments": 0
       },
       "metrics_updated_at": "2026-07-14T13:07:37.190393+09:00"
