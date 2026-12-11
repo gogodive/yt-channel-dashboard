@@ -3,8 +3,40 @@
   "handle": "gogodive",
   "channel_title": "고고다이브",
   "subscribers": 12400,
-  "fetched_at": "2026-12-10T17:52:53.125958+09:00",
+  "fetched_at": "2026-12-11T19:21:21.871783+09:00",
   "videos": [
+    {
+      "video_id": "7qHUioltnlE",
+      "title": "퇴사할게여 (Feat. 물공포증) | 물경력 EP.01",
+      "url": "https://www.youtube.com/watch?v=7qHUioltnlE",
+      "thumbnail": "https://i.ytimg.com/vi/7qHUioltnlE/hqdefault.jpg",
+      "published_at": "2026-12-11T08:00:04Z",
+      "duration": 273,
+      "format": "long",
+      "frozen": false,
+      "metrics": {
+        "views": 26,
+        "likes": 2,
+        "comments": 0
+      },
+      "metrics_updated_at": "2026-12-11T19:21:21.871783+09:00"
+    },
+    {
+      "video_id": "gjisPi9mDGs",
+      "title": "물공포증 보유자 프리다이빙 가능?",
+      "url": "https://www.youtube.com/watch?v=gjisPi9mDGs",
+      "thumbnail": "https://i.ytimg.com/vi/gjisPi9mDGs/hqdefault.jpg",
+      "published_at": "2026-12-11T07:06:50Z",
+      "duration": 19,
+      "format": "shorts",
+      "frozen": false,
+      "metrics": {
+        "views": 942,
+        "likes": 1,
+        "comments": 0
+      },
+      "metrics_updated_at": "2026-12-11T19:21:21.871783+09:00"
+    },
     {
       "video_id": "EMPHpeb0dbg",
       "title": "차마 실린더는 못먹겠더라...🤤",
@@ -15,11 +47,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 1154,
+        "views": 1248,
         "likes": 0,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-10T17:52:53.125958+09:00"
+      "metrics_updated_at": "2026-12-11T19:21:21.871783+09:00"
     },
     {
       "video_id": "zw3DXD8EkVQ",
@@ -31,11 +63,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 1217,
+        "views": 1229,
         "likes": 9,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-10T17:52:53.125958+09:00"
+      "metrics_updated_at": "2026-12-11T19:21:21.871783+09:00"
     },
     {
       "video_id": "KfR_Vor-hkc",
@@ -47,11 +79,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 332,
+        "views": 334,
         "likes": 1,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-10T17:52:53.125958+09:00"
+      "metrics_updated_at": "2026-12-11T19:21:21.871783+09:00"
     },
     {
       "video_id": "teLD3IBGT7U",
@@ -63,11 +95,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 3015,
+        "views": 3020,
         "likes": 7,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-10T17:52:53.125958+09:00"
+      "metrics_updated_at": "2026-12-11T19:21:21.871783+09:00"
     },
     {
       "video_id": "izR0n94fNNI",
@@ -83,7 +115,7 @@
         "likes": 7,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-10T17:52:53.125958+09:00"
+      "metrics_updated_at": "2026-12-11T19:21:21.871783+09:00"
     },
     {
       "video_id": "w4NSaZRNPdY",
@@ -3170,38 +3202,6 @@
         "views": 1966,
         "likes": 60,
         "comments": 14
-      },
-      "metrics_updated_at": "2026-07-14T13:07:37.190393+09:00"
-    },
-    {
-      "video_id": "cO5_-DN6mrU",
-      "title": "딥스테이션 프리다이빙 스쿠버다이빙 가기 전 필독🤿 깔끔 리뷰",
-      "url": "https://www.youtube.com/watch?v=cO5_-DN6mrU",
-      "thumbnail": "https://i.ytimg.com/vi/cO5_-DN6mrU/hqdefault.jpg",
-      "published_at": "2024-06-06T09:00:27Z",
-      "duration": 246,
-      "format": "long",
-      "frozen": true,
-      "metrics": {
-        "views": 7609,
-        "likes": 55,
-        "comments": 1
-      },
-      "metrics_updated_at": "2026-07-14T13:07:37.190393+09:00"
-    },
-    {
-      "video_id": "fj920mO2w2w",
-      "title": "36m 바닥 찍고 오기 #딥스테이션",
-      "url": "https://www.youtube.com/watch?v=fj920mO2w2w",
-      "thumbnail": "https://i.ytimg.com/vi/fj920mO2w2w/hqdefault.jpg",
-      "published_at": "2024-06-04T10:00:29Z",
-      "duration": 23,
-      "format": "shorts",
-      "frozen": true,
-      "metrics": {
-        "views": 3322,
-        "likes": 19,
-        "comments": 0
       },
       "metrics_updated_at": "2026-07-14T13:07:37.190393+09:00"
     }
