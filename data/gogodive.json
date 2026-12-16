@@ -3,7 +3,7 @@
   "handle": "gogodive",
   "channel_title": "고고다이브",
   "subscribers": 12400,
-  "fetched_at": "2026-12-15T23:59:19.943615+09:00",
+  "fetched_at": "2026-12-16T18:13:09.671643+09:00",
   "videos": [
     {
       "video_id": "_AYfPsWRaXM",
@@ -19,7 +19,7 @@
         "likes": 5,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-15T23:59:19.943615+09:00"
+      "metrics_updated_at": "2026-12-16T18:13:09.671643+09:00"
     },
     {
       "video_id": "fRVzwcgMk1I",
@@ -31,11 +31,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 1509,
-        "likes": 2,
+        "views": 1518,
+        "likes": 3,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-15T23:59:19.943615+09:00"
+      "metrics_updated_at": "2026-12-16T18:13:09.671643+09:00"
     },
     {
       "video_id": "7qHUioltnlE",
@@ -47,11 +47,11 @@
       "format": "long",
       "frozen": false,
       "metrics": {
-        "views": 916,
-        "likes": 8,
+        "views": 938,
+        "likes": 9,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-15T23:59:19.943615+09:00"
+      "metrics_updated_at": "2026-12-16T18:13:09.671643+09:00"
     },
     {
       "video_id": "gjisPi9mDGs",
@@ -67,7 +67,7 @@
         "likes": 2,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-15T23:59:19.943615+09:00"
+      "metrics_updated_at": "2026-12-16T18:13:09.671643+09:00"
     },
     {
       "video_id": "EMPHpeb0dbg",
@@ -83,7 +83,7 @@
         "likes": 0,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-15T23:59:19.943615+09:00"
+      "metrics_updated_at": "2026-12-16T18:13:09.671643+09:00"
     },
     {
       "video_id": "zw3DXD8EkVQ",
@@ -95,11 +95,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 1245,
+        "views": 1248,
         "likes": 9,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-15T23:59:19.943615+09:00"
+      "metrics_updated_at": "2026-12-16T18:13:09.671643+09:00"
     },
     {
       "video_id": "KfR_Vor-hkc",
@@ -115,7 +115,7 @@
         "likes": 1,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-15T23:59:19.943615+09:00"
+      "metrics_updated_at": "2026-12-16T18:13:09.671643+09:00"
     },
     {
       "video_id": "teLD3IBGT7U",
@@ -131,7 +131,7 @@
         "likes": 7,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-15T23:59:19.943615+09:00"
+      "metrics_updated_at": "2026-12-16T18:13:09.671643+09:00"
     },
     {
       "video_id": "izR0n94fNNI",
@@ -147,7 +147,7 @@
         "likes": 7,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-15T23:59:19.943615+09:00"
+      "metrics_updated_at": "2026-12-16T18:13:09.671643+09:00"
     },
     {
       "video_id": "w4NSaZRNPdY",
