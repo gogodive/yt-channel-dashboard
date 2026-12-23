@@ -3,8 +3,40 @@
   "handle": "gogodive",
   "channel_title": "고고다이브",
   "subscribers": 12400,
-  "fetched_at": "2026-12-22T11:11:56.970325+09:00",
+  "fetched_at": "2026-12-23T09:32:13.670899+09:00",
   "videos": [
+    {
+      "video_id": "fgzPP_lKJvk",
+      "title": "겨울 프리다이빙 해외 투어 BEST 3 🌊",
+      "url": "https://www.youtube.com/watch?v=fgzPP_lKJvk",
+      "thumbnail": "https://i.ytimg.com/vi/fgzPP_lKJvk/hqdefault.jpg",
+      "published_at": "2026-12-22T10:00:33Z",
+      "duration": 41,
+      "format": "shorts",
+      "frozen": false,
+      "metrics": {
+        "views": 274,
+        "likes": 4,
+        "comments": 0
+      },
+      "metrics_updated_at": "2026-12-23T09:32:13.670899+09:00"
+    },
+    {
+      "video_id": "8w3GrFoyULc",
+      "title": "겨울 프리다이빙 투어? 딱 정해드립니다 ✅ | 고고픽 EP.01",
+      "url": "https://www.youtube.com/watch?v=8w3GrFoyULc",
+      "thumbnail": "https://i.ytimg.com/vi/8w3GrFoyULc/hqdefault.jpg",
+      "published_at": "2026-12-22T10:00:10Z",
+      "duration": 124,
+      "format": "long",
+      "frozen": false,
+      "metrics": {
+        "views": 276,
+        "likes": 4,
+        "comments": 2
+      },
+      "metrics_updated_at": "2026-12-23T09:32:13.670899+09:00"
+    },
     {
       "video_id": "N9D2pO9922Q",
       "title": "자네 버디가 필요한가?",
@@ -15,11 +47,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 3080,
+        "views": 3087,
         "likes": 41,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-22T11:11:56.970325+09:00"
+      "metrics_updated_at": "2026-12-23T09:32:13.670899+09:00"
     },
     {
       "video_id": "_AYfPsWRaXM",
@@ -31,11 +63,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 1338,
+        "views": 1339,
         "likes": 5,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-22T11:11:56.970325+09:00"
+      "metrics_updated_at": "2026-12-23T09:32:13.670899+09:00"
     },
     {
       "video_id": "fRVzwcgMk1I",
@@ -47,11 +79,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 1547,
+        "views": 1549,
         "likes": 3,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-22T11:11:56.970325+09:00"
+      "metrics_updated_at": "2026-12-23T09:32:13.670899+09:00"
     },
     {
       "video_id": "7qHUioltnlE",
@@ -63,11 +95,11 @@
       "format": "long",
       "frozen": false,
       "metrics": {
-        "views": 1048,
+        "views": 1062,
         "likes": 10,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-22T11:11:56.970325+09:00"
+      "metrics_updated_at": "2026-12-23T09:32:13.670899+09:00"
     },
     {
       "video_id": "gjisPi9mDGs",
@@ -83,7 +115,7 @@
         "likes": 2,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-22T11:11:56.970325+09:00"
+      "metrics_updated_at": "2026-12-23T09:32:13.670899+09:00"
     },
     {
       "video_id": "EMPHpeb0dbg",
@@ -99,7 +131,7 @@
         "likes": 0,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-22T11:11:56.970325+09:00"
+      "metrics_updated_at": "2026-12-23T09:32:13.670899+09:00"
     },
     {
       "video_id": "zw3DXD8EkVQ",
@@ -111,11 +143,11 @@
       "format": "shorts",
       "frozen": false,
       "metrics": {
-        "views": 1268,
+        "views": 1273,
         "likes": 9,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-22T11:11:56.970325+09:00"
+      "metrics_updated_at": "2026-12-23T09:32:13.670899+09:00"
     },
     {
       "video_id": "KfR_Vor-hkc",
@@ -131,7 +163,7 @@
         "likes": 1,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-22T11:11:56.970325+09:00"
+      "metrics_updated_at": "2026-12-23T09:32:13.670899+09:00"
     },
     {
       "video_id": "teLD3IBGT7U",
@@ -147,7 +179,7 @@
         "likes": 7,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-22T11:11:56.970325+09:00"
+      "metrics_updated_at": "2026-12-23T09:32:13.670899+09:00"
     },
     {
       "video_id": "izR0n94fNNI",
@@ -163,7 +195,7 @@
         "likes": 7,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-22T11:11:56.970325+09:00"
+      "metrics_updated_at": "2026-12-23T09:32:13.670899+09:00"
     },
     {
       "video_id": "w4NSaZRNPdY",
@@ -3170,38 +3202,6 @@
         "views": 1161,
         "likes": 4,
         "comments": 0
-      },
-      "metrics_updated_at": "2026-07-14T13:07:37.190393+09:00"
-    },
-    {
-      "video_id": "VtVbkrowzsg",
-      "title": "프리다이빙 호흡법 숨 오래 참는 스태틱 꿀팁💙 대회, 수심 트레이닝 총정리",
-      "url": "https://www.youtube.com/watch?v=VtVbkrowzsg",
-      "thumbnail": "https://i.ytimg.com/vi/VtVbkrowzsg/hqdefault.jpg",
-      "published_at": "2024-06-27T09:58:37Z",
-      "duration": 1086,
-      "format": "long",
-      "frozen": true,
-      "metrics": {
-        "views": 25221,
-        "likes": 233,
-        "comments": 23
-      },
-      "metrics_updated_at": "2026-07-14T13:07:37.190393+09:00"
-    },
-    {
-      "video_id": "u5BNXi4DRZo",
-      "title": "다이빙 강사 하고싶다고😎 프린이에서 강사까지 비용 수입 꿀팁 다 알려드립니다",
-      "url": "https://www.youtube.com/watch?v=u5BNXi4DRZo",
-      "thumbnail": "https://i.ytimg.com/vi/u5BNXi4DRZo/hqdefault.jpg",
-      "published_at": "2024-06-20T09:00:53Z",
-      "duration": 517,
-      "format": "long",
-      "frozen": true,
-      "metrics": {
-        "views": 6405,
-        "likes": 76,
-        "comments": 11
       },
       "metrics_updated_at": "2026-07-14T13:07:37.190393+09:00"
     }
